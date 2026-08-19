@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "orientation-bot",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["ui/server.py"],
+      "port": 8765
+    }
+  ]
+}

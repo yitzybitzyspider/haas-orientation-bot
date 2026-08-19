@@ -1,0 +1,13 @@
+# generated course content — never commit or share (Haas IP policy)
+raw/
+knowledge/
+linked/
+upload/
+queue/
+links.json
+qr_codes.json
+
+# secrets & local env
+.env
+.venv/
+__pycache__/
