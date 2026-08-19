@@ -1,15 +1,15 @@
 # Haas FTMBA Orientation Bot
 
 Turn the FTMBA New Student Orientation bCourses course into a personal AI
-assistant that answers questions **with slide-level citations** — "(WeLaunch
-Day 1, slide 47)" — and links back to the original material on bCourses.
+assistant that answers questions **with slide-level citations** - "(WeLaunch
+Day 1, slide 47)" - and links back to the original material on bCourses.
 
 It extracts every orientation deck and page, follows every link that appears on
 slides (including **QR codes**, which it decodes), pulls the Haas registration/
 tech pages one hop beyond, and bundles everything into files you drop into a
 [claude.ai](https://claude.ai) Project.
 
-**Important:** this repo contains only the pipeline — no course content. You
+**Important:** this repo contains only the pipeline - no course content. You
 pull the content yourself with your own bCourses access, and your copy is for
 your personal use only. Do not share the generated files or your Project with
 others (Haas IP policy: course materials must not be reposted); share this repo
@@ -19,7 +19,7 @@ instead and let people build their own.
 
 You need: Python 3.9+, and a claude.ai account for the chatbot itself.
 
-**1. Get a bCourses access token** (this is personal — never share it):
+**1. Get a bCourses access token** (this is personal - never share it):
 bCourses → Account → Settings → scroll to **Approved Integrations** →
 **+ New Access Token** → purpose "orientation bot", no expiry (or your choice)
 → copy the token string.
@@ -44,7 +44,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 **4. Create the chatbot:** on claude.ai, make a new **Project** (e.g. "Haas
 Orientation"), upload the six `orientation-*.md` files from `upload/`, and paste
-`upload/project-instructions.md` into the Project's custom instructions. Done —
+`upload/project-instructions.md` into the Project's custom instructions. Done -
 ask it anything from orientation, on web or phone.
 
 **Re-sync** whenever new material is posted: rerun the five scripts (they're
@@ -64,5 +64,5 @@ interior is behind CalNet login; Google Forms are links, not content.
 
 `ui/` has a small local chat page (`python3 ui/server.py`, then open
 localhost:8765). It's a demo harness that needs an attending Claude Code
-session or your own backend — the claude.ai Project above is the primary way
+session or your own backend - the claude.ai Project above is the primary way
 to use the bot.

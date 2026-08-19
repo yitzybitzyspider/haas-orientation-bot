@@ -9,12 +9,12 @@ deep-link on every claim; never invent slide numbers or deadlines).
 
 ## Layout
 
-- `knowledge/` — one .md per deck/page; `## Slide N` headings are the citable units;
+- `knowledge/` - one .md per deck/page; `## Slide N` headings are the citable units;
   each file's header has the bCourses deep-link. Grep here first.
-- `linked/` — content fetched from URLs that appear on slides; `_index.json` maps
+- `linked/` - content fetched from URLs that appear on slides; `_index.json` maps
   every link to the slides citing it and its fetch status.
-- `upload/` — consolidated bundles + instructions for the claude.ai Project version.
-- `raw/` — original pptx/pdf/html downloads (git-ignored; canonical copies stay in bCourses).
+- `upload/` - consolidated bundles + instructions for the claude.ai Project version.
+- `raw/` - original pptx/pdf/html downloads (git-ignored; canonical copies stay in bCourses).
 
 ## Re-sync when bCourses changes
 
@@ -26,12 +26,12 @@ deep-link on every claim; never invent slide numbers or deadlines).
 ```
 
 Canvas token lives in `../mba-podcast/.env` (shared with the podcast project).
-Files-index API is locked for students — always walk module pages (already how
+Files-index API is locked for students - always walk module pages (already how
 `fetch_course.py` works).
 
 ## Known gaps
 
-- Embedded videos (ACE D&D chapter pages, 2 YouTube links) not transcribed —
+- Embedded videos (ACE D&D chapter pages, 2 YouTube links) not transcribed -
   deliberately deferred ("videos last").
 - ~25 image-only slides have no extractable text.
 - Not fetched: BIO Emergency Contact Google Form, one private Google Sheet,
